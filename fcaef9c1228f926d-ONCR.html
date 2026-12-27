@@ -241,7 +241,7 @@
 function showErr(t){var e=document.getElementById('errbar'); if(e){e.style.display='block'; e.textContent='⚠ '+t;}}
 window.onerror=function(msg,src,ln,col,err){showErr(msg+(ln?(' :'+ln):'')+(err&&err.stack?('\n'+err.stack):'')); return false;};
 const MODEL = {"years":["2024","2025","2026"],"regions":["Closed"],"centers":["Closed"],"regionOfCenter":{"Closed":0},"rbhs":["ONCR"],"rbhOfCenter":[0],"day1":{"2024":"2024-07-16","2025":null,"2026":null},"maxDay":96,"curDay":96,"classes":["6","7","8","9","10","11E","11M","12E","12M"],"classRows":[[0,0,0,2,1,0,0.0,112.0,112.0],[0,0,0,1,1,0,0.0,20.0,20.0],[0,0,0,5,1,0,3.0,82.0,82.0],[0,0,0,7,1,0,0.0,99.0,99.0],[0,0,0,7,1,2,0.0,83.0,83.0],[0,0,0,8,1,0,0.0,196.0,196.0],[0,0,0,8,1,2,0.0,20.0,20.0],[0,0,0,5,1,2,0.0,51.0,51.0],[0,0,0,4,1,2,0.0,59.0,59.0],[0,0,0,6,1,0,0.0,80.0,80.0],[0,0,0,6,1,2,0.0,6.0,6.0],[0,0,0,4,1,0,1.0,178.0,178.0],[0,0,0,3,1,0,1.0,45.0,45.0],[0,0,0,3,1,2,0.0,77.0,77.0],[0,0,0,2,1,2,0.0,101.0,101.0],[0,0,0,0,1,0,0.0,26.0,26.0]],"blankClass":[0,0,0],"ff2026":[],"pmCats":["Free","Paid"],"rtCats":["Digital","Offline","Bulk","No Source"],"dayRows":[[0,0,0,1,0,55,9.0],[0,0,0,1,0,42,2.0],[0,0,0,1,0,94,6.0],[0,0,0,1,0,16,162.0],[0,0,0,1,0,5,9.0],[0,0,0,1,0,7,1.0],[0,0,0,1,0,8,6.0],[0,0,0,1,0,10,25.0],[0,0,0,1,0,11,8.0],[0,0,0,1,0,12,78.0],[0,0,0,1,0,13,44.0],[0,0,0,1,0,14,110.0],[0,0,0,1,0,15,106.0],[0,0,0,1,0,31,24.0],[0,0,0,1,0,33,18.0],[0,0,0,1,0,34,8.0],[0,0,0,1,0,35,25.0],[0,0,0,1,0,44,4.0],[0,0,0,1,0,53,3.0],[0,0,0,1,0,57,7.0],[0,0,0,1,0,59,7.0],[0,0,0,1,0,71,4.0],[0,0,0,1,0,9,6.0],[0,0,0,1,0,18,2.0],[0,0,0,1,0,32,8.0],[0,0,0,1,0,51,3.0],[0,0,0,1,0,82,3.0],[0,0,0,1,0,3,5.0],[0,0,0,1,0,4,0.0],[0,0,0,1,0,6,5.0],[0,0,0,1,0,38,3.0],[0,0,0,1,0,40,3.0],[0,0,0,1,0,41,3.0],[0,0,0,1,0,46,1.0],[0,0,0,1,0,47,6.0],[0,0,0,1,0,48,4.0],[0,0,0,1,0,50,1.0],[0,0,0,1,0,54,6.0],[0,0,0,1,0,56,5.0],[0,0,0,1,0,60,5.0],[0,0,0,1,0,61,7.0],[0,0,0,1,0,62,4.0],[0,0,0,1,0,66,5.0],[0,0,0,1,0,67,2.0],[0,0,0,1,0,70,3.0],[0,0,0,1,0,73,6.0],[0,0,0,1,0,74,3.0],[0,0,0,1,0,76,1.0],[0,0,0,1,0,77,1.0],[0,0,0,1,0,78,3.0],[0,0,0,1,0,80,1.0],[0,0,0,1,0,86,1.0],[0,0,0,1,0,87,4.0],[0,0,0,1,0,90,4.0],[0,0,0,1,0,95,5.0],[0,0,0,1,0,96,5.0],[0,0,0,1,0,28,1.0],[0,0,0,1,0,37,1.0],[0,0,0,1,0,43,2.0],[0,0,0,1,0,52,2.0],[0,0,0,1,0,58,3.0],[0,0,0,1,0,69,6.0],[0,0,0,1,0,83,3.0],[0,0,0,1,0,89,2.0],[0,0,0,1,0,26,1.0],[0,0,0,1,0,75,1.0],[0,0,0,1,0,1,1.0],[0,0,0,1,0,17,2.0],[0,0,0,1,0,29,1.0],[0,0,0,1,0,39,2.0],[0,0,0,1,0,64,1.0],[0,0,0,1,0,63,2.0],[0,0,0,1,0,68,4.0],[0,0,0,1,0,81,2.0],[0,0,0,1,0,85,1.0],[0,0,0,1,0,91,2.0],[0,0,0,1,0,21,1.0],[0,0,0,1,0,25,1.0],[0,0,0,1,0,92,1.0],[0,0,0,1,0,2,1.0],[0,0,0,1,0,84,1.0],[0,0,0,1,0,19,2.0],[0,0,0,1,0,65,1.0],[0,0,0,1,2,33,222.0],[0,0,0,1,2,49,69.0],[0,0,0,1,2,80,94.0],[0,0,0,1,2,37,12.0],[0,0,0,1,2,83,0.0],[0,0,0,1,2,82,0.0]],"pmRows":[[0,0,0,1,0,1,201.0],[0,0,0,1,0,0,637.0],[0,0,0,1,2,0,397.0]],"rtRows":[[0,0,0,1,0,838.0],[0,0,0,1,2,397.0]],"metRows":[[0,0,0,1,0,838.0,167.0,138.0,3.0],[0,0,0,1,2,397.0,227.0,121.0,0.0]],"uniCenter":[[0,0,0,1231]],"uniRegion":[[0,0,1231]],"uniYear":[1231,0,0],"uniCenterTT":[[0,0,0,1,1231]],"testTypes":["Insta","VIQ","Insta VIQ","VIQ+","NAT-Jan"],"mktCats":[],"mktRows":[],"mktMetRows":[],"atVals":[],"atRows":[],"rbhName":"ONCR"};
-const GEN = "2026-12-27 13:23";
+const GEN = "2026-12-27 14:39";
 function getVar(n){return getComputedStyle(document.documentElement).getPropertyValue(n).trim()||'#888';}
 const YVAR={0:'--y2024',1:'--y2025',2:'--y2026'};
 function yc(i){return getVar(YVAR[i]);}
@@ -662,16 +662,22 @@ function renderMktCategory(){
   for(const [r,c,t,rti,mi,n] of MODEL.mktRows){ if(match(r,c)&&mt(t)&&mrt(rti)) tot[mi]+=n; }
   const grand = tot.reduce((a,b)=>a+b,0);
 
-  // table
-  let h='<table><thead><tr><th style="text-align:left">Marketing Category</th><th>Count</th><th>%</th></tr></thead><tbody>';
   const order = cats.map((c,i)=>({c,i,v:tot[i]})).filter(x=>x.v>0).sort((a,b)=>b.v-a.v);
-  order.forEach(({c,v})=>{
-    const pct = grand>0?(v/grand*100).toFixed(1):'0.0';
-    h+=`<tr><td style="text-align:left">${c}</td><td>${fmt(v)}</td><td>${pct}%</td></tr>`;
-  });
-  h+=`<tr style="font-weight:700"><td style="text-align:left">Total</td><td>${fmt(grand)}</td><td>100%</td></tr>`;
-  h+='</tbody></table>';
-  document.getElementById('mktTableWrap').innerHTML=h;
+
+  if(MODEL.seoPage){
+    // SEO-only editable view: Count | Spent (editable) | CPR (auto) | % of Total Reg
+    renderMktCategorySEO(order, grand);
+  } else {
+    // table (standard, unchanged)
+    let h='<table><thead><tr><th style="text-align:left">Marketing Category</th><th>Count</th><th>%</th></tr></thead><tbody>';
+    order.forEach(({c,v})=>{
+      const pct = grand>0?(v/grand*100).toFixed(1):'0.0';
+      h+=`<tr><td style="text-align:left">${c}</td><td>${fmt(v)}</td><td>${pct}%</td></tr>`;
+    });
+    h+=`<tr style="font-weight:700"><td style="text-align:left">Total</td><td>${fmt(grand)}</td><td>100%</td></tr>`;
+    h+='</tbody></table>';
+    document.getElementById('mktTableWrap').innerHTML=h;
+  }
 
   // pie chart
   const svg=document.getElementById('mktPieChart');
@@ -712,6 +718,89 @@ function renderMktCategory(){
     }
     ang+=a;
   });
+}
+
+// ---- Marketing Category (2026) - SEO editable Spent/CPR view ----------
+function seoLoad(){ try{ return JSON.parse(localStorage.getItem('viq_seo_spend_v1'))||{}; }catch(e){ return {}; } }
+function seoSave(m){ try{ localStorage.setItem('viq_seo_spend_v1', JSON.stringify(m)); }catch(e){} }
+function renderMktCategorySEO(order, grand){
+  if(window.SEO_SPENT===undefined){ window.SEO_SPENT=seoLoad(); window.SEO_LOCKED=(Object.keys(window.SEO_SPENT).length>0); }
+  const S=window.SEO_SPENT, locked=window.SEO_LOCKED;
+  let h='<table><thead><tr><th style="text-align:left">Marketing Category</th><th>Count</th><th>Spent</th><th>CPR</th><th>% of Total Reg</th></tr></thead><tbody>';
+  let totSpent=0;
+  order.forEach(({c,v})=>{
+    const pct = grand>0?(v/grand*100).toFixed(1):'0.0';
+    const raw = (S[c]!==undefined && S[c]!=='' && S[c]!==null && !isNaN(Number(S[c])))? Number(S[c]) : null;
+    if(raw!==null) totSpent+=raw;
+    const cpr = (raw!==null && v>0)? Math.round(raw/v) : null;
+    const key = encodeURIComponent(c);
+    const spentCell = locked
+      ? (raw!==null?fmt(raw):'')
+      : '<input type="number" min="0" step="1" class="seoSpent" data-cat="'+key+'" data-count="'+v+'" value="'+(raw!==null?raw:'')+'" style="width:96px;padding:4px 6px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font:inherit">';
+    h+='<tr><td style="text-align:left">'+c+'</td><td>'+fmt(v)+'</td><td class="seoSpentCell">'+spentCell+'</td>'
+      +'<td class="seoCprCell" data-cat="'+key+'">'+(cpr!==null?fmt(cpr):'')+'</td><td>'+pct+'%</td></tr>';
+  });
+  const totCpr=(totSpent>0&&grand>0)?Math.round(totSpent/grand):null;
+  h+='<tr style="font-weight:700"><td style="text-align:left">Total</td><td>'+fmt(grand)+'</td>'
+    +'<td id="seoTotSpent">'+(totSpent>0?fmt(totSpent):'')+'</td>'
+    +'<td id="seoTotCpr">'+(totCpr!==null?fmt(totCpr):'')+'</td><td>100%</td></tr>';
+  h+='</tbody></table>';
+  const bs='padding:7px 16px;border-radius:7px;border:1px solid var(--line);font-size:13px;font-weight:600;cursor:pointer;font-family:inherit';
+  h+='<div style="margin-top:14px;display:flex;gap:10px;flex-wrap:wrap;align-items:center">'
+    +'<button id="seoSubmit" style="'+bs+';background:var(--accent);color:#fff;border-color:var(--accent)">Submit</button>'
+    +'<button id="seoEdit" style="'+bs+';background:var(--panel);color:var(--ink)">Edit</button>'
+    +'<span style="flex:1"></span>'
+    +'<button id="seoExport" style="'+bs+';background:var(--panel);color:var(--muted)" title="Download your spend values (to copy to another computer)">Export</button>'
+    +'<label style="'+bs+';background:var(--panel);color:var(--muted)" title="Load spend values from a file">Import<input type="file" id="seoImport" accept="application/json,.json" style="display:none"></label>'
+    +'</div>'
+    +'<div class="hint" style="margin-top:8px">CPR = Spent &divide; Count (auto, not editable). Spend values are saved on this device; use Export/Import to move them to another computer.</div>';
+  document.getElementById('mktTableWrap').innerHTML=h;
+  seoWire();
+}
+function seoWire(){
+  const sub=document.getElementById('seoSubmit'), ed=document.getElementById('seoEdit');
+  if(sub){ sub.disabled=window.SEO_LOCKED; sub.style.opacity=window.SEO_LOCKED?0.45:1; sub.onclick=seoSubmit; }
+  if(ed){ ed.disabled=!window.SEO_LOCKED; ed.style.opacity=!window.SEO_LOCKED?0.45:1; ed.onclick=seoEnterEdit; }
+  const ex=document.getElementById('seoExport'); if(ex) ex.onclick=seoExport;
+  const im=document.getElementById('seoImport'); if(im) im.onchange=seoImport;
+  document.querySelectorAll('.seoSpent').forEach(function(inp){
+    inp.oninput=function(){
+      const cnt=Number(inp.dataset.count)||0;
+      const val=(inp.value===''||isNaN(Number(inp.value)))?null:Number(inp.value);
+      const cell=document.querySelector('.seoCprCell[data-cat="'+inp.dataset.cat+'"]');
+      if(cell) cell.textContent=(val!==null&&cnt>0)?fmt(Math.round(val/cnt)):'';
+      seoRecalcTotals();
+    };
+  });
+}
+function seoRecalcTotals(){
+  let ts=0,tc=0;
+  document.querySelectorAll('.seoSpent').forEach(function(inp){
+    const v=(inp.value===''||isNaN(Number(inp.value)))?0:Number(inp.value); ts+=v; tc+=Number(inp.dataset.count)||0;
+  });
+  const te=document.getElementById('seoTotSpent'); if(te) te.textContent=ts>0?fmt(ts):'';
+  const tce=document.getElementById('seoTotCpr'); if(tce) tce.textContent=(ts>0&&tc>0)?fmt(Math.round(ts/tc)):'';
+}
+function seoSubmit(){
+  const m=window.SEO_SPENT||{};
+  document.querySelectorAll('.seoSpent').forEach(function(inp){
+    const cat=decodeURIComponent(inp.dataset.cat);
+    if(inp.value===''||isNaN(Number(inp.value))) delete m[cat]; else m[cat]=Number(inp.value);
+  });
+  window.SEO_SPENT=m; seoSave(m); window.SEO_LOCKED=true;
+  renderMktCategory();
+}
+function seoEnterEdit(){ window.SEO_LOCKED=false; renderMktCategory(); }
+function seoExport(){
+  const blob=new Blob([JSON.stringify(window.SEO_SPENT||{},null,2)],{type:'application/json'});
+  const a=document.createElement('a'); a.href=URL.createObjectURL(blob); a.download='viq_seo_spend.json';
+  document.body.appendChild(a); a.click(); a.remove(); setTimeout(function(){URL.revokeObjectURL(a.href);},1000);
+}
+function seoImport(e){
+  const f=e.target.files&&e.target.files[0]; if(!f){return;}
+  const rd=new FileReader();
+  rd.onload=function(){ try{ const m=JSON.parse(rd.result); if(m&&typeof m==='object'&&!Array.isArray(m)){ window.SEO_SPENT=m; seoSave(m); window.SEO_LOCKED=true; renderMktCategory(); } else { alert('Invalid file.'); } }catch(err){ alert('Could not read file.'); } };
+  rd.readAsText(f); e.target.value='';
 }
 
 // ---- Admission Test-wise count (2026) ---------------------------------
